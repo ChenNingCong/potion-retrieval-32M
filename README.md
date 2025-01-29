@@ -1,27 +1,14 @@
 ---
 library_name: model2vec
 license: mit
-model_name: potion-retrieval-512dim-60kvocab-v1replica-v1
+model_name: potion-retrieval-32M
 tags:
 - embeddings
 - static-embeddings
-- mteb
 - sentence-transformers
 ---
 
-```
-Average (All)                                                 49.73
-Average (MTEB)                                                49.76
-Classification                                                59.56
-Clustering                                                    30.55
-PairClassification                                            76.38
-Reranking                                                     50.05
-Retrieval                                                     36.35
-STS                                                           73.22
-Summarization                                                 28.85
-PEARL                                                         49.31
-WordSim                                                       50.02
-```
+
 
 # potion-retrieval-32M Model Card
 
@@ -60,6 +47,23 @@ Model2vec creates a small, static model that outperforms other static embedding 
 - Post-training re-regularization: after training, the model is re-regularized by weighting the tokens based on their frequency, applying PCA, and finally applying [SIF weighting](https://openreview.net/pdf?id=SyK00v5xx).
 
 The results for this model can be found on the [Model2Vec results page](https://github.com/MinishLab/model2vec/blob/main/results/README.md).
+
+## Results
+
+The results for this model are shown in the table below. The full Model2Vec results for all models can be found on the [Model2Vec results page](https://github.com/MinishLab/model2vec/blob/main/results/README.md).
+```
+Average (All)                                                 49.73
+Average (MTEB)                                                49.76
+Classification                                                59.56
+Clustering                                                    30.55
+PairClassification                                            76.38
+Reranking                                                     50.05
+Retrieval                                                     36.35
+STS                                                           73.22
+Summarization                                                 28.85
+PEARL                                                         49.31
+WordSim                                                       50.02
+```
 
 ## Additional Resources
 
