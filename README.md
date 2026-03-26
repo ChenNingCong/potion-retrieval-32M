@@ -48,22 +48,19 @@ Model2vec creates a small, static model that outperforms other static embedding 
 
 The results for this model can be found on the [Model2Vec results page](https://github.com/MinishLab/model2vec/blob/main/results/README.md).
 
+
 ## Results
 
-The results for this model are shown in the table below. The full Model2Vec results for all models can be found on the [Model2Vec results page](https://github.com/MinishLab/model2vec/blob/main/results/README.md).
-```
-Average (All)                                                 49.73
-Average (MTEB)                                                49.76
-Classification                                                59.56
-Clustering                                                    30.55
-PairClassification                                            76.38
-Reranking                                                     50.05
-Retrieval                                                     36.35
-STS                                                           73.22
-Summarization                                                 28.85
-PEARL                                                         49.31
-WordSim                                                       50.02
-```
+| Model | Retrieval Score |
+|:---|---:|
+| [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) | 42.92 |
+| **[potion-retrieval-32M](https://huggingface.co/minishlab/potion-retrieval-32M)** | **35.06** |
+| [static-retrieval-mrl-en-v1](https://huggingface.co/minishlab/static-retrieval-mrl-en-v1) | 34.95 |
+| [potion-base-32M](https://huggingface.co/minishlab/potion-base-32M) | 32.67 |
+
+The results show that **potion-retrieval-32M** is the most performant static retrieval model, reaching 81.69% of the performance of [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) with a retrieval score of 35.06 while being orders of magnitude faster.
+
+For full results, see the [MTEB leaderboard](https://huggingface.co/spaces/mteb/leaderboard).
 
 ## Additional Resources
 
@@ -80,12 +77,15 @@ Model2Vec was developed by the [Minish Lab](https://github.com/MinishLab) team c
 ## Citation
 
 Please cite the [Model2Vec repository](https://github.com/MinishLab/model2vec) if you use this model in your work.
-```
+```bibtex
 @software{minishlab2024model2vec,
-  authors = {Stephan Tulkens and Thomas van Dongen},
-  title = {Model2Vec: The Fastest State-of-the-Art Static Embeddings in the World},
-  year = {2024},
-  url = {https://github.com/MinishLab/model2vec}
+  author       = {Stephan Tulkens and {van Dongen}, Thomas},
+  title        = {Model2Vec: Fast State-of-the-Art Static Embeddings},
+  year         = {2024},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.17270888},
+  url          = {https://github.com/MinishLab/model2vec},
+  license      = {MIT}
 }
 ```
 
