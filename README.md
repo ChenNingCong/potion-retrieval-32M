@@ -49,9 +49,10 @@ Model2vec creates a small, static model that outperforms other static embedding 
 The results for this model can be found on the [Model2Vec results page](https://github.com/MinishLab/model2vec/blob/main/results/README.md).
 
 
+
 ## Results
 
-| Model | Retrieval Score |
+| Model | MTEB Retrieval Score |
 |:---|---:|
 | [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) | 42.92 |
 | **[potion-retrieval-32M](https://huggingface.co/minishlab/potion-retrieval-32M)** | **35.06** |
