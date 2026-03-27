@@ -1,4 +1,5 @@
 ---
+base_model: minishlab/potion-base-32M
 datasets:
 - sentence-transformers/gooaq
 - sentence-transformers/msmarco-co-condenser-margin-mse-sym-mnrl-mean-v1
@@ -20,6 +21,7 @@ tags:
 - embeddings
 - static-embeddings
 - sentence-transformers
+base_model_relation: finetune
 ---
 
 
