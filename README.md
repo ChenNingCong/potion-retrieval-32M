@@ -1,4 +1,18 @@
 ---
+datasets:
+- sentence-transformers/gooaq
+- sentence-transformers/msmarco-co-condenser-margin-mse-sym-mnrl-mean-v1
+- sentence-transformers/squad
+- sentence-transformers/s2orc
+- sentence-transformers/all-nli
+- sentence-transformers/paq
+- sentence-transformers/trivia-qa
+- bclavie/msmarco-10m-triplets
+- nthakur/swim-ir-monolingual
+- sentence-transformers/pubmedqa
+- sentence-transformers/miracl
+- sentence-transformers/mldr
+- sentence-transformers/mr-tydi
 library_name: model2vec
 license: mit
 model_name: potion-retrieval-32M
